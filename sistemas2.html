@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas de autos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="codigo.js"></script>
+</head>
+
+<body class="body2">
+    <div class="contenedor2">
+        <h1>Afiliar Cliente</h1>
+        <form>
+            <p>Nombre del Cliente: <input type="text" id="nombre" placeholder="indique su nombre"></p>
+            <p>Apellido del Cliente: <input type="text" id="apellido" placeholder="indique su apellido"></p>
+            <p>Edad del Cliente: <input type="number" id="edad"></p>
+            <p>Fecha: <input type="date" name="fecha" value="2007-01-20"></p>
+            <p>Email: <input type="email" id="email" placeholder="indique su email"></p>
+            <p>Código del Cliente: <input type="number" name="código"></p>
+            <p>Expediente del Cliente: <input type="number" name="expediente"></p>
+            <p>Historia del Cliente: <textarea></textarea> </p>
+        </form>
+        <p><button onclick="afiliar()"> AFILIAR </button></p>
+        <br>
+        <p id="resultado3"></p>
+    </div>
+
+    <div class="contenedor2">
+        <h1>Cotizar Auto</h1>
+        <br>
+        <form>
+            <p>Marca: <select id="marca">
+                    <option value="1">Ferrari</option>
+                    <option value="2">Mercedes</option>
+                    <option value="3">BMW</option>
+                    <option value="4">Fiat</option>
+                    <option value="5">Toyota</option>
+                </select></p>
+            <p>Tipo de auto: <select id="tipo">
+                    <option value="1">Camioneta</option>
+                    <option value="2">Sedan</option>
+                    <option value="3">Deportivo</option>
+                    <option value="4">Coupé</option>
+                </select></p>
+            <p>Comentarios: <textarea></textarea></p>
+        </form>
+        <button onclick="cotizar()"> COTIZAR </button></p>
+        <br>
+        <p id="resultado4"></p>
+    </div>
+</body>
+</html>

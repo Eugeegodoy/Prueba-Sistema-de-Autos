@@ -1,0 +1,67 @@
+h1 {
+    color: brown;
+    text-align: center;
+    font-size: 40px;
+    text-shadow: 2px 2px 3px black;
+}
+
+.contenedor1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    text-shadow: 2px 2px 3px brown;
+    background-image: url(fondo\ autos.jpg);
+    width: 1500px;
+    height: 800px;
+    background-size: cover;
+    padding-top: 200px;
+}
+
+body {
+    background-color: azure;
+}
+
+.boton {
+    width: 80px;
+    height: 30px;
+    color: brown;
+}
+
+.contenedor2 {
+    border: solid black;
+    text-align: center;
+    font-family: 'Franklin Goth ic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(232, 208, 171);
+    width: 500px;
+    height: 400px;
+    background-size: cover;
+    font-size: 18px;
+    display: inline-table;
+    margin-left: 150px;
+}
+
+.body2 {
+    background-image: url(fondo\ autos.jpg);
+    width: 1500px;
+    height: 800px;
+    background-size: cover;
+    padding-top: 200px;
+}
+
+#resultado2 {
+    font-size: 25px;
+    color: blue;
+    background-color: white;
+}
+
+#resultado3 {
+    font-size: 25px;
+    color: black;
+    font-family: 'Franklin Goth ic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#resultado4 {
+    font-size: 25px;
+    color: black;
+    font-family: 'Franklin Goth ic Medium', 'Arial Narrow', Arial, sans-serif;
+}
